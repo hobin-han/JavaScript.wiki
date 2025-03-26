@@ -1,5 +1,5 @@
 I am a sidebar!
 
-* [[Installation]]
- * [[Installation#contribute]]
 * [[Guide for Git & GitHub]]
+* [[Installation]]
+   * [[Installation#contribute]]
