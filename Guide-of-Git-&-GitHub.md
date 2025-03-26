@@ -11,7 +11,7 @@ This is the Guide page of Git and GitHub.
 1. issues ([example](https://github.com/andreareginato/betterspecs/issues))
 1. 
 
-### GitHub Doc
+## GitHub Doc
 1. [gitignore](https://github.com/github/gitignore)
 1. [generating ssh keys](https://help.github.com/articles/generating-ssh-keys)
 1. [setting your username in git](https://help.github.com/articles/setting-your-username-in-git)
@@ -19,5 +19,5 @@ This is the Guide page of Git and GitHub.
 1. [mastering markdown](https://guides.github.com/features/mastering-markdown)
 1. [markup](https://github.com/github/markup#markups)
 
-### Additional
-[markdown cheet sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+## Additional
+- [markdown cheet sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
