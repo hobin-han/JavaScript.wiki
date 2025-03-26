@@ -5,7 +5,6 @@ This is the Guide page of Git and GitHub.
 1. [git clone](https://git-scm.com/docs/git-clone)
 
 # GitHub
-[Guide File](https://www.packtpub.com/sites/default/files/downloads/3716OT_ColorImages.pdf)
 1. [notifications](https://github.com/notifications)
 1. [stars](https://github.com/stars) ([example](https://github.com/freeCodeCamp/freeCodeCamp))
 1. issues ([example](https://github.com/andreareginato/betterspecs/issues))
