@@ -10,13 +10,14 @@ This is the Guide page of Git and GitHub.
 1. issues ([example](https://github.com/andreareginato/betterspecs/issues))
 1. 
 
-## GitHub Doc
+## [GitHub Doc](https://guides.github.com/introduction/flow)
 1. [gitignore](https://github.com/github/gitignore)
 1. [generating ssh keys](https://help.github.com/articles/generating-ssh-keys)
 1. [setting your username in git](https://help.github.com/articles/setting-your-username-in-git)
 1. [setting your email in git](https://help.github.com/articles/setting-your-email-in-git)
 1. [mastering markdown](https://guides.github.com/features/mastering-markdown)
 1. [markup](https://github.com/github/markup#markups)
+1. [flow](https://docs.github.com/ko/get-started/using-github/github-flow)
 
 ## Additional
 - [markdown cheet sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
