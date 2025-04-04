@@ -1,4 +1,4 @@
 I am a sidebar!
 
-* [[JavaScript with Data Structures and Algorithm]]
+* [[Home]] // JavaScript
 * [[Guide for Git & GitHub]]
