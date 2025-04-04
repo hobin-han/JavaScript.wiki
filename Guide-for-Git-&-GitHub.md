@@ -20,5 +20,4 @@ This is the Guide page of Git and GitHub.
 
 ## Additional
 - [markdown cheet sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-- [closing issues](https://help.github.com/articles/closing-issues-via-commit-messages)
-Check - [PR #2](https://github.com/hobin-han/JavaScript/pull/2) and [Issue #3](https://github.com/hobin-han/JavaScript/issues/3)
+- [closing issues](https://help.github.com/articles/closing-issues-via-commit-messages) - check [PR #2](https://github.com/hobin-han/JavaScript/pull/2) and [Issue #3](https://github.com/hobin-han/JavaScript/issues/3)
