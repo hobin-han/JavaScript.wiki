@@ -8,7 +8,6 @@ This is the Guide page of Git and GitHub.
 1. [notifications](https://github.com/notifications)
 1. [stars](https://github.com/stars) ([example](https://github.com/freeCodeCamp/freeCodeCamp))
 1. issues ([example](https://github.com/andreareginato/betterspecs/issues))
-1. 
 
 ## [GitHub Doc](https://guides.github.com/introduction/flow)
 1. [gitignore](https://github.com/github/gitignore)
@@ -21,3 +20,5 @@ This is the Guide page of Git and GitHub.
 
 ## Additional
 - [markdown cheet sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- [closing issues](https://help.github.com/articles/closing-issues-via-commit-messages)
+Check - [PR #2](https://github.com/hobin-han/JavaScript/pull/2) and [Issue #3](https://github.com/hobin-han/JavaScript/issues/3)
