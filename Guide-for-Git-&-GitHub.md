@@ -21,5 +21,4 @@ This is the Guide page of Git and GitHub.
 ## Additional
 - [markdown cheet sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - [closing issues](https://help.github.com/articles/closing-issues-via-commit-messages) - check [PR #2](https://github.com/hobin-han/JavaScript/pull/2) and [Issue #3](https://github.com/hobin-han/JavaScript/issues/3)
-- [GitHub Pages](https://pages.github.com/), [blog](https://github.com/blog/272-github-pages)
-https://github.blog/engineering/engineering-principles/eight-lessons-learned-hacking-on-github-pages-for-six-months/
+- [GitHub Pages](https://pages.github.com/), [blog](https://github.com/blog/272-github-pages), [blog](https://github.blog/engineering/engineering-principles/eight-lessons-learned-hacking-on-github-pages-for-six-months)
